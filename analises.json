@@ -1,9 +1,9 @@
 {
-  "atualizado": "2026-11-28",
+  "atualizado": "2026-11-29",
   "ativos": {
     "KLBN4": {
       "sinal": "desfavoravel",
-      "data": "2026-11-28",
+      "data": "2026-11-29",
       "cotacao": 3.36,
       "origem": "ambos",
       "resumo": "O lucro vem caindo o ano todo (houve prejuízo no 1º trimestre) e a geração de caixa livre praticamente sumiu em 12 meses, com a dívida ainda alta. A piora é da própria empresa, somada ao mercado fraco, e ela já é a maior posição da carteira (~13%).",
@@ -20,7 +20,7 @@
     },
     "BBAS3": {
       "sinal": "desfavoravel",
-      "data": "2026-11-28",
+      "data": "2026-11-29",
       "cotacao": 16.9,
       "origem": "ambos",
       "resumo": "Lucro, rentabilidade e dividendos em queda, e a inadimplência do agro ainda não parou de subir. A ação subiu forte em 26/11 e de novo em 27/11 com a confirmação de Trabuco para a Fazenda, mas foi um movimento de todo o mercado; os problemas do banco continuam os mesmos.",
@@ -37,7 +37,7 @@
     },
     "CMIG4": {
       "sinal": "neutro",
-      "data": "2026-11-28",
+      "data": "2026-11-29",
       "cotacao": 11.32,
       "origem": "mercado",
       "resumo": "O lucro do trimestre foi bom mesmo tirando a reversão pontual de provisão, e a dívida está sob controle. Mas o governador eleito descartou a privatização e a empresa trocou de CEO duas vezes em poucos meses, o que mantém o risco político alto. Sinais mistos.",
@@ -54,7 +54,7 @@
     },
     "AXIA3": {
       "sinal": "favoravel",
-      "data": "2026-11-28",
+      "data": "2026-11-29",
       "cotacao": 50.4,
       "origem": "mercado",
       "resumo": "A empresa segue gerando muito caixa e pagando dividendos grandes, e anunciou (fato relevante de 27/11) novo resgate de ações preferenciais. A ação subiu com o rali da bolsa nesta semana. O lucro ajustado caiu no trimestre, o que merece acompanhamento.",
@@ -71,7 +71,7 @@
     },
     "TAEE11": {
       "sinal": "neutro",
-      "data": "2026-11-28",
+      "data": "2026-11-29",
       "cotacao": 41.24,
       "origem": "mercado",
       "resumo": "Resultado sólido e dividendo de 100% do lucro, típico de transmissora. Mas a dívida subiu bastante com a compra de ativos da Energisa e o preço já está acima do seu preço médio, sem grande desconto.",
@@ -88,7 +88,7 @@
     },
     "WEGE3": {
       "sinal": "neutro",
-      "data": "2026-11-28",
+      "data": "2026-11-29",
       "cotacao": 50.77,
       "origem": "proprio",
       "resumo": "Empresa de altíssima qualidade, mas o trimestre veio abaixo do esperado, com margens um pouco menores por custos e tarifas nos EUA. A ação não está barata e já subiu bem acima do seu preço médio. (Cotação de fechamento de 27/11 não confirmada; mantido o último valor checado.)",
@@ -105,7 +105,7 @@
     },
     "TOTS3": {
       "sinal": "neutro",
-      "data": "2026-11-28",
+      "data": "2026-11-29",
       "cotacao": 36.71,
       "origem": "ambos",
       "resumo": "A operação vai bem (receita e EBITDA crescendo), mas o lucro caiu porque a empresa se endividou para comprar a Linx. A ação também sofreu com a queda geral da bolsa após a eleição.",
@@ -122,7 +122,7 @@
     },
     "WRLD11": {
       "sinal": "neutro",
-      "data": "2026-11-28",
+      "data": "2026-11-29",
       "cotacao": 151.1,
       "origem": "mercado",
       "resumo": "Acompanha ações do mundo todo em dólar. As bolsas lá fora subiram em 27/11, mas o dólar despencou para perto de R$ 5,50 com o otimismo sobre o Brasil, e isso derrubou o ETF em reais. É o lado ruim da proteção cambial.",
@@ -139,7 +139,7 @@
     },
     "URPR11": {
       "sinal": "desfavoravel",
-      "data": "2026-11-28",
+      "data": "2026-11-29",
       "cotacao": 16.13,
       "origem": "proprio",
       "resumo": "O fundo segue em crise, sem solução à vista: o resultado do 3º trimestre foi negativo e há valores a pagar relevantes sem explicação clara. É uma das maiores posições da carteira, o que pesa contra aumentar.",
@@ -156,7 +156,7 @@
     },
     "HABT11": {
       "sinal": "neutro",
-      "data": "2026-11-28",
+      "data": "2026-11-29",
       "cotacao": 61.99,
       "origem": "ambos",
       "resumo": "O dividendo está estável em R$ 0,92 há dois meses, mas a gestora mostrou que 11 dos 39 CRIs estão em alerta ou estressados, sem provisão para perdas. Ainda não se sabe quanto esses casos pesam no patrimônio; por isso fica neutro, com atenção.",
@@ -173,10 +173,10 @@
     },
     "MXRF11": {
       "sinal": "neutro",
-      "data": "2026-11-28",
-      "cotacao": 8.69,
+      "data": "2026-11-29",
+      "cotacao": 8.96,
       "origem": "ambos",
-      "resumo": "Fundo grande e diversificado, mas fez o primeiro corte de dividendo (pequeno) e o resultado vem abaixo do pagamento há três meses, consumindo a reserva. (Cotação de fechamento de 27/11 não confirmada; mantido o último valor checado.)",
+      "resumo": "Fundo grande e diversificado, mas fez o primeiro corte de dividendo (pequeno) e o resultado vem abaixo do pagamento há três meses, consumindo a reserva.",
       "motivos": [
         "Dividendo caiu de R$ 0,10 para R$ 0,095 em outubro",
         "Resultado abaixo do pagamento por 3 meses seguidos",
@@ -190,7 +190,7 @@
     },
     "ARRI11": {
       "sinal": "desfavoravel",
-      "data": "2026-11-28",
+      "data": "2026-11-29",
       "cotacao": 3.0,
       "origem": "proprio",
       "resumo": "Os dividendos foram cortados duas vezes e o lucro atual cobre menos da metade do que é pago, então um novo corte é provável. Há CRIs com problema sério (Ipatinga e Raposo).",
@@ -207,7 +207,7 @@
     },
     "VGHF11": {
       "sinal": "desfavoravel",
-      "data": "2026-11-28",
+      "data": "2026-11-29",
       "cotacao": 4.2,
       "origem": "proprio",
       "resumo": "Cortes de dividendo seguidos, perdas em crédito e dependência de vender ativos para pagar. A cota caiu cerca de 20% só em novembro.",
@@ -224,10 +224,10 @@
     },
     "JSAF11": {
       "sinal": "favoravel",
-      "data": "2026-11-28",
-      "cotacao": 6.68,
+      "data": "2026-11-29",
+      "cotacao": 6.76,
       "origem": "mercado",
-      "resumo": "Dividendo estável em R$ 0,08 o ano todo, sem problemas relatados e com bom caixa. A queda da cota acompanha o mercado de fundos, não um problema do próprio fundo. (Cotação de fechamento de 27/11 não confirmada; mantido o último valor checado.)",
+      "resumo": "Dividendo estável em R$ 0,08 o ano todo, sem problemas relatados e com bom caixa. A queda da cota acompanha o mercado de fundos, não um problema do próprio fundo.",
       "motivos": [
         "Dividendo de R$ 0,08 estável desde janeiro, sem cortes",
         "Nenhum problema de crédito relatado",
@@ -241,7 +241,7 @@
     },
     "VGIR11": {
       "sinal": "neutro",
-      "data": "2026-11-28",
+      "data": "2026-11-29",
       "cotacao": 8.62,
       "origem": "ambos",
       "resumo": "O fundo não relata inadimplência e o dividendo segue alto, mas houve pequena redução, a reserva é quase zero e há concentração em CRIs de um mesmo devedor. A cota se recuperou um pouco com a alta geral dos fundos.",
@@ -258,7 +258,7 @@
     },
     "GARE11": {
       "sinal": "favoravel",
-      "data": "2026-11-28",
+      "data": "2026-11-29",
       "cotacao": 8.17,
       "origem": "mercado",
       "resumo": "Fundo de imóveis com contratos longos, sem inadimplência e dividendo estável. A cota recuou junto com o mercado. (Cotação de fechamento de 27/11 não confirmada; mantido o último valor checado.)",
@@ -275,7 +275,7 @@
     },
     "CYCR11": {
       "sinal": "favoravel",
-      "data": "2026-11-28",
+      "data": "2026-11-29",
       "cotacao": 8.25,
       "origem": "mercado",
       "resumo": "Todos os CRIs em dia e dividendo igual há dez meses. Atenção: em outubro o resultado ficou abaixo do pago e a reserva é pequena, então pode haver leve redução.",
@@ -292,7 +292,7 @@
     },
     "VCRI11": {
       "sinal": "desfavoravel",
-      "data": "2026-11-28",
+      "data": "2026-11-29",
       "cotacao": 6.62,
       "origem": "proprio",
       "resumo": "Cortou o dividendo, tem três problemas de crédito em aberto e o resultado não cobre o que paga. A cota caiu forte desde setembro.",
@@ -309,7 +309,7 @@
     },
     "SNAG11": {
       "sinal": "neutro",
-      "data": "2026-11-28",
+      "data": "2026-11-29",
       "cotacao": 9.55,
       "origem": "mercado",
       "resumo": "O fundo vai bem: inadimplência zero, dividendo estável e reserva confortável. O sinal é neutro só pela concentração: já é uma das maiores posições (~12%) e o crédito agro em geral está em crise.",
@@ -326,10 +326,10 @@
     },
     "AAZQ11": {
       "sinal": "desfavoravel",
-      "data": "2026-11-28",
-      "cotacao": 5.35,
+      "data": "2026-11-29",
+      "cotacao": 5.5,
       "origem": "proprio",
-      "resumo": "Suspendeu os dividendos em setembro e outubro por problemas de crédito (Cotribá, Ubyfol). Há risco de novas perdas e é uma das maiores posições da carteira. (Cotação de fechamento de 27/11 não confirmada; mantido o último valor checado.)",
+      "resumo": "Suspendeu os dividendos em setembro e outubro por problemas de crédito (Cotribá, Ubyfol). Há risco de novas perdas e é uma das maiores posições da carteira.",
       "motivos": [
         "Dividendos zerados em setembro e outubro; retomada de novembro ainda não anunciada (cota caiu ~5% em 23/11 sem fato novo)",
         "Cotribá inadimplente, com possível nova provisão de ~R$ 0,18 por cota",
@@ -343,7 +343,7 @@
     },
     "XPCA11": {
       "sinal": "neutro",
-      "data": "2026-11-28",
+      "data": "2026-11-29",
       "cotacao": 6.81,
       "origem": "ambos",
       "resumo": "Há uma perda conhecida (Agrogalaxy) e o dividendo caiu levemente, mas a gestão diz que os demais devedores estão em dia. A cota caiu ~16% no último mês sem causa clara que eu tenha encontrado; vale cautela.",
@@ -360,7 +360,7 @@
     },
     "VGIA11": {
       "sinal": "desfavoravel",
-      "data": "2026-11-28",
+      "data": "2026-11-29",
       "cotacao": 8.3,
       "origem": "proprio",
       "resumo": "A cooperativa Languiru está inadimplente desde julho e representa cerca de 12% do patrimônio. Enquanto isso não se resolve, o risco de perda e de novos cortes continua.",
@@ -377,10 +377,10 @@
     },
     "RURA11": {
       "sinal": "desfavoravel",
-      "data": "2026-11-28",
-      "cotacao": 7.42,
+      "data": "2026-11-29",
+      "cotacao": 7.61,
       "origem": "proprio",
-      "resumo": "Paga mais do que ganha (usa lucro acumulado) e os casos problemáticos já somam 9% da carteira, com novo calote do Grupo Leal. O dividendo vem caindo. (Cotação de fechamento de 27/11 não confirmada; mantido o último valor checado.)",
+      "resumo": "Paga mais do que ganha (usa lucro acumulado) e os casos problemáticos já somam 9% da carteira, com novo calote do Grupo Leal. O dividendo vem caindo.",
       "motivos": [
         "Resultado de outubro de R$ 0,06 contra R$ 0,10 pagos",
         "Casos com provisão somam 9,3% da carteira",
@@ -394,7 +394,7 @@
     },
     "RZAG11": {
       "sinal": "neutro",
-      "data": "2026-11-28",
+      "data": "2026-11-29",
       "cotacao": 7.8,
       "origem": "ambos",
       "resumo": "O dividendo segue alto (R$ 0,125), mas há um CRA em default (Uniggel) e uma assembleia polêmica, com votos até 30/11, para emitir cotas a outro fundo da mesma gestora. Resultado esperado até 01/12.",
