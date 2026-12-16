@@ -1,12 +1,12 @@
 {
-  "atualizado": "2026-12-15",
+  "atualizado": "2026-12-16",
   "ativos": {
     "KLBN4": {
       "sinal": "desfavoravel",
-      "data": "2026-12-15",
-      "cotacao": 2.75,
+      "data": "2026-12-16",
+      "cotacao": 2.74,
       "origem": "ambos",
-      "resumo": "O lucro vem caindo o ano todo e a geração de caixa livre praticamente sumiu, com a dívida ainda alta. A previsão de custo de 2026 piorou e ainda não inclui o prejuízo da fábrica de Otacílio Costa, parada sem data de volta. Na segunda (14/12) a ação caiu mais 3,9%, para R$ 2,75, num dia ruim da bolsa (Ibovespa −1%), sem notícia própria. É a maior posição da carteira (~12%).",
+      "resumo": "O lucro vem caindo o ano todo e a geração de caixa livre praticamente sumiu, com a dívida ainda alta. A previsão de custo de 2026 piorou e ainda não inclui o prejuízo da fábrica de Otacílio Costa, parada desde 18/11 sem data de volta. Na terça (15/12) a ação fechou a R$ 2,74 (−0,4%), em dia de queda da bolsa; a empresa publicou um comunicado em 16/12 cujo conteúdo ainda não foi possível confirmar. É a maior posição da carteira (~12%).",
       "motivos": [
         "3T26: lucro de R$ 393 mi (−18%) e EBITDA −12%; margem caiu de ~39% para 33%",
         "Novo (10/12): custo caixa de 2026 previsto em ~R$ 3.500 por tonelada, ~6% acima do topo da faixa original; investimentos cortados de R$ 3,3 bi para R$ 3,1 bi",
@@ -20,10 +20,10 @@
     },
     "BBAS3": {
       "sinal": "desfavoravel",
-      "data": "2026-12-15",
-      "cotacao": 15.07,
+      "data": "2026-12-16",
+      "cotacao": 14.93,
       "origem": "ambos",
-      "resumo": "Lucro, rentabilidade e dividendos em queda, e o calote do agro ainda não melhora (em novembro só 67% das parcelas rurais foram pagas). Na sexta (11/12) a S&P rebaixou a avaliação de crédito própria do banco e citou risco de novos cortes de dividendo; na segunda (14/12) a ação fechou a R$ 15,07 (−1,5%), em dia de bolsa negativa. A troca de presidente segue sem confirmação oficial.",
+      "resumo": "Lucro, rentabilidade e dividendos em queda, e o calote do agro ainda não melhora (em novembro só 67% das parcelas rurais foram pagas). A S&P rebaixou na semana passada a avaliação de crédito própria do banco e citou risco de novos cortes de dividendo. Na terça (15/12) a ação caiu mais 0,9%, para R$ 14,93, com a bolsa no menor nível em 11 meses. A troca de presidente segue sem confirmação.",
       "motivos": [
         "3T26: lucro ajustado de R$ 1,27 bi (−66,5%) e ROE de 2,8%; inadimplência acima de 90 dias em 6,08% (agro 6,92%)",
         "Novo (11/12): S&P rebaixou o perfil de crédito próprio do BB de BBB para BB+ (nota final mantida em BB); projeta ROE de só 4–5% em 2026 e 6–9% em 2027 e vê chance de novos cortes de dividendo para preservar capital. A Moody's já tinha feito corte parecido no início do mês",
@@ -37,10 +37,10 @@
     },
     "CMIG4": {
       "sinal": "neutro",
-      "data": "2026-12-15",
-      "cotacao": 11.06,
+      "data": "2026-12-16",
+      "cotacao": 11.11,
       "origem": "mercado",
-      "resumo": "O lucro do trimestre foi bom mesmo tirando a reversão pontual de provisão, e a dívida está sob controle. Em 11/12 divulgou plano de investir R$ 7,4 bi em 2027 (cerca de 10% mais que em 2026) e R$ 40,5 bi até 2031, o que segura dividendos maiores. O governador eleito descartou a privatização e promete mexer na empresa; o plano será revisto no 1º trimestre. Sinais mistos.",
+      "resumo": "O lucro do trimestre foi bom mesmo tirando a reversão pontual de provisão, e a dívida está sob controle. Anunciou JCP de R$ 0,23 por ação (data-com 22/12, pago em duas parcelas em 2027) e plano de investir R$ 40,5 bi até 2031, a ser revisto no 1º trimestre. O governador eleito descartou a privatização e promete mexer na empresa. Sinais mistos.",
       "motivos": [
         "Lucro ajustado do 3T26 de R$ 923 mi (+18%); o lucro total de R$ 1,7 bi inclui reversão pontual de provisão",
         "EBITDA ajustado +31% e alavancagem de 2,4x",
@@ -54,10 +54,10 @@
     },
     "AXIA3": {
       "sinal": "neutro",
-      "data": "2026-12-15",
-      "cotacao": 47.55,
+      "data": "2026-12-16",
+      "cotacao": 48.15,
       "origem": "ambos",
-      "resumo": "A empresa segue gerando muito caixa e pagando dividendos grandes, e está simplificando a estrutura. Em 11/12 aprovou mais um resgate de preferenciais, de R$ 4 bi (pagamento em 04/01/27). A ação ficou estável na segunda (R$ 47,55), cerca de 4% abaixo do preço médio. O lucro ajustado caiu no trimestre e os analistas seguem divididos. Fica neutro.",
+      "resumo": "A empresa segue gerando muito caixa e pagando dividendos grandes, e está simplificando a estrutura com o resgate de R$ 4 bi em preferenciais (pagamento em 04/01/27). A ação subiu 1,3% na terça (15/12), para R$ 48,15, quase no preço médio. O lucro ajustado caiu no trimestre e os analistas seguem divididos. Fica neutro.",
       "motivos": [
         "Lucro regulatório do 3T26 de R$ 3,4 bi (+77%) e até R$ 11,7 bi em dividendos aprovados para 2026",
         "Alavancagem moderada (1,7x a 2,0x)",
@@ -71,8 +71,8 @@
     },
     "TAEE11": {
       "sinal": "neutro",
-      "data": "2026-12-15",
-      "cotacao": 38.62,
+      "data": "2026-12-16",
+      "cotacao": 38.34,
       "origem": "mercado",
       "resumo": "Resultado sólido e dividendo de 100% do lucro, típico de transmissora. Em 04/12 concluiu reforços na rede da EATE antes do prazo, o que aumenta a receita. Mas a dívida subiu bastante com a compra de ativos da Energisa, e o Safra tirou a ação da carteira de dividendos por ver pouco retorno no preço atual.",
       "motivos": [
@@ -88,10 +88,10 @@
     },
     "WEGE3": {
       "sinal": "neutro",
-      "data": "2026-12-15",
-      "cotacao": 47.4,
+      "data": "2026-12-16",
+      "cotacao": 46.54,
       "origem": "proprio",
-      "resumo": "Empresa de altíssima qualidade, mas o trimestre veio abaixo do esperado, com margens um pouco menores por custos e tarifas nos EUA. Em 09/12 anunciou a compra de 51% da sua distribuidora no Canadá por cerca de R$ 481 mi, negócio pequeno para o tamanho dela, que reforça a América do Norte. A ação não está barata, bem acima do seu preço médio.",
+      "resumo": "Empresa de altíssima qualidade, mas o trimestre veio abaixo do esperado, com margens um pouco menores por custos e tarifas nos EUA. Em 15/12 aprovou JCP de R$ 0,088 por ação (data-com 18/12, pago em março) e reorganizou o bloco de controle, que segue com 50,1% das ações, sem mudança na gestão. A ação não está barata.",
       "motivos": [
         "3T26: lucro de R$ 1,67 bi (+0,9%), abaixo do consenso",
         "Margem EBITDA caiu para 21,6% (−0,6 p.p.)",
@@ -105,10 +105,10 @@
     },
     "TOTS3": {
       "sinal": "neutro",
-      "data": "2026-12-15",
-      "cotacao": 31.55,
+      "data": "2026-12-16",
+      "cotacao": 31.56,
       "origem": "ambos",
-      "resumo": "A operação vai bem (receita e EBITDA crescendo), mas o lucro caiu porque a empresa se endividou para comprar a Linx. A ação oscila muito com o humor da bolsa: caiu 4,5% em 03/12, dia de medo fiscal, sem notícia própria.",
+      "resumo": "A operação vai bem (receita e EBITDA crescendo), mas o lucro caiu porque a empresa se endividou para comprar a Linx. Em 14/12 anunciou JCP de R$ 0,16 por ação (data-base 16/12, pago em 30/12). A ação oscila muito com o humor da bolsa e ficou estável na terça (R$ 31,56).",
       "motivos": [
         "Receita +13% e EBITDA ajustado +17% no 3T26",
         "Lucro ajustado de R$ 237 mi (−8,8%) por juros maiores",
@@ -122,10 +122,10 @@
     },
     "WRLD11": {
       "sinal": "neutro",
-      "data": "2026-12-15",
-      "cotacao": 151.8,
+      "data": "2026-12-16",
+      "cotacao": 149.55,
       "origem": "mercado",
-      "resumo": "Acompanha ações do mundo todo em dólar. A bolsa americana segue caindo (S&P 500 −1,15% em 14/12) por medo de juros altos e de bolha em IA, e o dólar em alta (R$ 5,77) só amortece parte disso. O fundo fechou perto de R$ 151,80.",
+      "resumo": "Acompanha ações do mundo todo em dólar. A bolsa americana segue caindo (S&P 500 −1,3% em 15/12, menor nível desde abril) por medo de juros altos e de bolha em IA, e o dólar estável (R$ 5,77) não amortece. O fundo estava a R$ 149,55 na manhã de 16/12.",
       "motivos": [
         "Novo (14/12): S&P 500 caiu 1,15% e Nasdaq 1,18%, depois de uma semana de −3%",
         "Fed subiu os juros para 4,00%–4,25% em 09/12 e projeta mais altas em 2027",
@@ -139,10 +139,10 @@
     },
     "URPR11": {
       "sinal": "desfavoravel",
-      "data": "2026-12-15",
-      "cotacao": 14.48,
+      "data": "2026-12-16",
+      "cotacao": 14.44,
       "origem": "proprio",
-      "resumo": "O fundo segue em crise: o resultado do 3º trimestre foi negativo e há valores a pagar relevantes sem explicação clara. Em 14/12 informou que os imóveis do empreendimento Nilo (SP), ligado a um CRI do fundo, só devem passar aos compradores no 1º semestre de 2027, por atraso no cartório; isso adia dinheiro. A cota caiu 2,2% na segunda, para R$ 14,48. É uma das maiores posições da carteira.",
+      "resumo": "O fundo segue em crise: o resultado do 3º trimestre foi negativo e há valores a pagar relevantes sem explicação clara. Em 14/12 informou que os imóveis do empreendimento Nilo (SP), ligado a um CRI do fundo, só devem passar aos compradores no 1º semestre de 2027, por atraso no cartório; isso adia dinheiro. A cota segue em queda: R$ 14,44 na terça (15/12). É uma das maiores posições da carteira.",
       "motivos": [
         "Resultado contábil do 3T26 negativo em R$ 22 mi (ajuste de valor justo de −R$ 31 mi)",
         "R$ 247 mi (quase 25% do patrimônio) em 'outros valores a pagar' sem detalhe",
@@ -156,8 +156,8 @@
     },
     "HABT11": {
       "sinal": "neutro",
-      "data": "2026-12-15",
-      "cotacao": 59.24,
+      "data": "2026-12-16",
+      "cotacao": 58.6,
       "origem": "ambos",
       "resumo": "O dividendo voltou a subir, para R$ 0,95 (era R$ 0,92), o que é bom sinal. Mas 11 dos 39 CRIs seguem em alerta ou estressados, sem provisão para perdas, e o relatório de novembro ainda precisa mostrar se isso piorou. Fica neutro, com atenção.",
       "motivos": [
@@ -173,8 +173,8 @@
     },
     "MXRF11": {
       "sinal": "neutro",
-      "data": "2026-12-15",
-      "cotacao": 8.55,
+      "data": "2026-12-16",
+      "cotacao": 8.42,
       "origem": "ambos",
       "resumo": "Fundo grande e diversificado. Fez um corte pequeno de dividendo, mas o relatório publicado em 02/12 mostra que em outubro o resultado (R$ 0,098 por cota) voltou a cobrir o pagamento de R$ 0,095. A gestora diz que vai priorizar devedores mais sólidos.",
       "motivos": [
@@ -190,10 +190,10 @@
     },
     "ARRI11": {
       "sinal": "desfavoravel",
-      "data": "2026-12-15",
-      "cotacao": 2.79,
+      "data": "2026-12-16",
+      "cotacao": 2.76,
       "origem": "proprio",
-      "resumo": "Os dividendos foram cortados duas vezes e o que o fundo ganha de forma recorrente cobre menos da metade do que paga. O relatório de novembro (14/12) mostra lucro maior, mas por um ganho pontual sem explicação; tirando isso, a renda dos CRIs caiu. Uma boa notícia: o empreendimento do CRI Raposo obteve o Habite-se, o que permite começar a receber. A cota subiu 2,6% na segunda, para R$ 2,79.",
+      "resumo": "Os dividendos foram cortados duas vezes e o que o fundo ganha de forma recorrente cobre menos da metade do que paga. O relatório de novembro (14/12) mostra lucro maior, mas por um ganho pontual sem explicação; tirando isso, a renda dos CRIs caiu. Uma boa notícia: o empreendimento do CRI Raposo obteve o Habite-se, o que permite começar a receber. A cota estava em torno de R$ 2,76.",
       "motivos": [
         "Dividendo de R$ 0,05 em novembro (pago em 07/12), depois de cair de R$ 0,09 em 2026",
         "Novo (14/12): resultado de novembro de R$ 1,02 mi (~R$ 0,049 por cota), mas R$ 0,63 mi vieram de ganho pontual; sem ele, ~R$ 0,019 por cota, abaixo de outubro (~R$ 0,022)",
@@ -207,8 +207,8 @@
     },
     "VGHF11": {
       "sinal": "desfavoravel",
-      "data": "2026-12-15",
-      "cotacao": 3.9,
+      "data": "2026-12-16",
+      "cotacao": 3.8,
       "origem": "proprio",
       "resumo": "Cortes de dividendo ao longo do ano, perdas em crédito e dependência de vender ativos para pagar. Em novembro o dividendo subiu um pouco (R$ 0,055) e a gestora diz que está trocando participações em empresas por crédito, mas ainda é cedo para falar em virada.",
       "motivos": [
@@ -224,8 +224,8 @@
     },
     "JSAF11": {
       "sinal": "favoravel",
-      "data": "2026-12-15",
-      "cotacao": 6.27,
+      "data": "2026-12-16",
+      "cotacao": 6.22,
       "origem": "mercado",
       "resumo": "Dividendo estável em R$ 0,08 o ano todo, sem problemas relatados e com bom caixa. A queda da cota acompanha o mercado de fundos, não um problema do próprio fundo.",
       "motivos": [
@@ -241,10 +241,10 @@
     },
     "VGIR11": {
       "sinal": "desfavoravel",
-      "data": "2026-12-15",
-      "cotacao": 7.76,
+      "data": "2026-12-16",
+      "cotacao": 7.55,
       "origem": "proprio",
-      "resumo": "O dividendo foi cortado de novo: R$ 0,10 por cota em dezembro (era R$ 0,12 em novembro e R$ 0,13 até outubro), e a gestora só disse que reflete o resultado operacional. A cota caiu forte na sexta e se estabilizou na segunda (R$ 7,76, +0,6%). O relatório de novembro, que pode explicar o corte, ainda não saiu.",
+      "resumo": "O dividendo foi cortado de novo: R$ 0,10 por cota em dezembro (era R$ 0,12 em novembro e R$ 0,13 até outubro), e a gestora só disse que reflete o resultado operacional. A cota caiu forte desde o anúncio e estava em torno de R$ 7,55. O relatório de novembro, que pode explicar o corte, ainda não saiu.",
       "motivos": [
         "Novo (10/12): dividendo de R$ 0,10 (pago em 17/12), queda de ~16% sobre novembro e de ~23% sobre o patamar de R$ 0,13",
         "Resultado de outubro (~R$ 0,117) já ficava abaixo do pago; reserva praticamente nula",
@@ -254,14 +254,14 @@
         "Peso pequeno (~0,9%)"
       ],
       "vender": false,
-      "venda": "Mesmo com o corte, o novo dividendo (R$ 0,10) anualizado rende ~15,6% sobre o preço de R$ 7,71, acima do Tesouro Selic líquido (~11,7%), e não há calote relatado. Não vender agora; se o próximo relatório mostrar problema de crédito ou o resultado cair abaixo de ~R$ 0,08 por cota, vender passa a fazer sentido."
+      "venda": "Mesmo com o corte, o novo dividendo (R$ 0,10) anualizado rende ~15,9% sobre o preço de R$ 7,55, acima do Tesouro Selic líquido (~11,7%), e não há calote relatado. Não vender agora; se o relatório de novembro mostrar problema de crédito ou o resultado cair abaixo de ~R$ 0,08 por cota, vender passa a fazer sentido."
     },
     "GARE11": {
       "sinal": "favoravel",
-      "data": "2026-12-15",
-      "cotacao": 7.8,
+      "data": "2026-12-16",
+      "cotacao": 7.69,
       "origem": "mercado",
-      "resumo": "Fundo de imóveis com contratos longos, sem inadimplência e dividendo estável (R$ 0,083). Está vendendo imóveis com lucro para quitar dívida, e nesta segunda (14/12) aprovou nova emissão de até R$ 850 mi a R$ 9,00 por cota, acima do preço da bolsa (~R$ 7,82), voltada a investidores profissionais. A cota acompanha o mercado de fundos.",
+      "resumo": "Fundo de imóveis com contratos longos, sem inadimplência e dividendo estável (R$ 0,083). Está vendendo imóveis com lucro para quitar dívida, e lançou nova emissão de até R$ 850 mi a R$ 9,00 por cota, acima do preço da bolsa (~R$ 7,69), voltada a investidores profissionais. A cota acompanha o mercado de fundos.",
       "motivos": [
         "Dividendo de R$ 0,083 mantido em novembro (pago em 07/12); sem inadimplência e contratos longos (~9,7 anos)",
         "1ª etapa da venda ao Riza concluída (R$ 392 mi, lucro > R$ 92 mi); 2ª etapa a partir de jan/27",
@@ -275,10 +275,10 @@
     },
     "CYCR11": {
       "sinal": "favoravel",
-      "data": "2026-12-15",
-      "cotacao": 7.78,
+      "data": "2026-12-16",
+      "cotacao": 7.85,
       "origem": "mercado",
-      "resumo": "Todos os CRIs em dia e dividendo igual há onze meses (R$ 0,106 também em novembro). A gestora prevê pagamentos parecidos nos próximos meses; atenção só à reserva pequena.",
+      "resumo": "Todos os CRIs em dia e dividendo igual há onze meses (R$ 0,106 também em novembro). Em 15/12 saiu o relatório de novembro, que fala em quitação de um CRI e mudanças na carteira; ainda não foi possível ler os números. Atenção só à reserva pequena.",
       "motivos": [
         "Dividendo de R$ 0,106 mantido em novembro (pago em 14/12)",
         "Todos os 29 CRIs adimplentes",
@@ -292,7 +292,7 @@
     },
     "VCRI11": {
       "sinal": "neutro",
-      "data": "2026-12-15",
+      "data": "2026-12-16",
       "cotacao": 6.48,
       "origem": "proprio",
       "resumo": "O relatório de novembro trouxe melhora: o fundo ganhou ~R$ 0,10 por cota, acima dos R$ 0,09 pagos, a reserva subiu para ~R$ 0,04 por cota e a gestora prevê pagar entre R$ 0,08 e R$ 0,11 até o fim do ano. Mas os três créditos com problema (Serpasa, Ekko, Casa e Vídeo, ~6% do patrimônio) seguem em cobrança. Sai de vermelho para neutro: melhora de um mês ainda precisa se confirmar.",
@@ -309,10 +309,10 @@
     },
     "SNAG11": {
       "sinal": "neutro",
-      "data": "2026-12-15",
-      "cotacao": 9.44,
+      "data": "2026-12-16",
+      "cotacao": 9.4,
       "origem": "mercado",
-      "resumo": "O fundo vai bem: dividendo estável, reserva confortável e nenhum atraso registrado. Mas o Grupo Ruiz (~5% do patrimônio) pediu recuperação judicial em outubro; o fundo trocou esse crédito por cotas de outro fundo que fica com as fazendas, por isso não aparece como atraso. Neutro pela concentração (~12% da carteira) e pela crise do crédito agro.",
+      "resumo": "O fundo vai bem: manteve o dividendo em R$ 0,12 em dezembro (anunciado em 15/12, pago em 23/12), com reserva confortável e nenhum atraso registrado. Mas o Grupo Ruiz (~5% do patrimônio) pediu recuperação judicial em outubro; o fundo trocou esse crédito por cotas de outro fundo que fica com as fazendas. Neutro pela concentração (~12% da carteira) e pela crise do crédito agro.",
       "motivos": [
         "Dividendo de R$ 0,12 mantido também em novembro (pago em 25/11)",
         "Inadimplência oficial zero, mas o Grupo Ruiz (~5% do patrimônio) está em recuperação judicial; o crédito foi trocado por cotas de um fundo que fica com as fazendas",
@@ -326,7 +326,7 @@
     },
     "AAZQ11": {
       "sinal": "desfavoravel",
-      "data": "2026-12-15",
+      "data": "2026-12-16",
       "cotacao": 5.45,
       "origem": "proprio",
       "resumo": "Voltou a pagar dividendo em novembro (R$ 0,05, pago em 14/12), depois de dois meses zerado, mas ainda bem abaixo dos R$ 0,08–0,09 de antes. Os problemas de crédito (Cotribá, Ubyfol) seguem em negociação e é uma das maiores posições da carteira; um mês de retomada ainda não confirma a recuperação.",
@@ -343,10 +343,10 @@
     },
     "XPCA11": {
       "sinal": "neutro",
-      "data": "2026-12-15",
-      "cotacao": 6.34,
+      "data": "2026-12-16",
+      "cotacao": 6.32,
       "origem": "ambos",
-      "resumo": "Há uma perda conhecida (Agrogalaxy) e o lucro de outubro caiu para cerca de R$ 0,066 por cota, abaixo dos R$ 0,09 pagos, por oscilação de juros e dólar após a eleição. A gestão diz que os demais devedores estão em dia. A cota subiu 0,8% na segunda, para R$ 6,34; o resultado de novembro ainda não saiu.",
+      "resumo": "Há uma perda conhecida (Agrogalaxy) e o lucro de outubro caiu para cerca de R$ 0,066 por cota, abaixo dos R$ 0,09 pagos, por oscilação de juros e dólar após a eleição. A gestão diz que os demais devedores estão em dia. A cota ficou em R$ 6,32; o resultado de novembro ainda não saiu.",
       "motivos": [
         "Dividendo de R$ 0,09 mantido em novembro (pago em 14/12), depois do corte de R$ 0,10",
         "Lucro de outubro de R$ 2,99 mi (~R$ 0,066 por cota), metade de setembro e abaixo do pago",
@@ -356,12 +356,12 @@
         "Peso relevante (~7,6%) e setor agro em crise (inadimplência rural em 9,6%)"
       ],
       "vender": false,
-      "venda": "O lucro de outubro anualizado (~12,6% sobre o preço de hoje) ainda fica um pouco acima do Tesouro Selic líquido (~11,7%), e a queda veio da marcação a mercado após a eleição, não de novo calote. Não é problema estrutural ainda; se o lucro de novembro seguir fraco, vale reavaliar."
+      "venda": "O lucro de outubro anualizado (~12,5% sobre o preço de hoje) ainda fica um pouco acima do Tesouro Selic líquido (~11,7%), e a queda veio da marcação a mercado após a eleição, não de novo calote. Não é problema estrutural ainda; se o lucro de novembro seguir fraco, vale reavaliar."
     },
     "VGIA11": {
       "sinal": "neutro",
-      "data": "2026-12-15",
-      "cotacao": 8.05,
+      "data": "2026-12-16",
+      "cotacao": 7.9,
       "origem": "ambos",
       "resumo": "A cooperativa Languiru segue inadimplente desde julho (~12% do patrimônio), mas o quadro melhora: o resultado de outubro subiu forte e em 10/12 o fundo aumentou o dividendo para R$ 0,13 (era R$ 0,12 há três meses). Ainda falta saber como termina a cobrança da Languiru. Segue neutro.",
       "motivos": [
@@ -377,8 +377,8 @@
     },
     "RURA11": {
       "sinal": "desfavoravel",
-      "data": "2026-12-15",
-      "cotacao": 7.23,
+      "data": "2026-12-16",
+      "cotacao": 7.17,
       "origem": "proprio",
       "resumo": "Paga mais do que ganha (usa lucro acumulado) e os casos problemáticos já somam 9% da carteira, com novo calote do Grupo Leal. O dividendo vem caindo.",
       "motivos": [
@@ -394,10 +394,10 @@
     },
     "RZAG11": {
       "sinal": "neutro",
-      "data": "2026-12-15",
-      "cotacao": 7.52,
+      "data": "2026-12-16",
+      "cotacao": 7.28,
       "origem": "ambos",
-      "resumo": "O dividendo segue alto (R$ 0,13 em novembro, pago em 14/12), mas há um CRA em default (Uniggel) e uma assembleia polêmica para emitir cotas só para outro fundo da mesma gestora (LSAG11), pagas com a carteira desse fundo. A votação foi adiada pela 7ª vez, agora até 18/12. A cota subiu 2,5% na segunda, para R$ 7,52.",
+      "resumo": "O dividendo segue alto (R$ 0,125 em novembro, pago em 14/12), mas há um CRA em default (Uniggel) e uma assembleia polêmica para emitir cotas só para outro fundo da mesma gestora (LSAG11), pagas com a carteira desse fundo. A votação foi adiada pela 7ª vez, até 18/12. A cota caiu ~3% na terça, para R$ 7,28.",
       "motivos": [
         "Dividendo de ~R$ 0,13 estável desde julho (R$ 0,125 arredondado)",
         "Resultado abaixo do pago, usando reserva",
